@@ -1,4 +1,3 @@
 
 streamlit==1.68.0
-ultralytics==8.4.230
-opencv-python-headless==5.1.0.95
+ultralytics-opencv-headless==8.4.230
